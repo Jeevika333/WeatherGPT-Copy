@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Rain and precipitation",
+    "text": "Rain probability is the forecast chance of measurable precipitation at a location over the forecast period. A probability is not a guarantee. For outdoor plans, check the latest local forecast before leaving and carry suitable rain protection when precipitation is likely."
+  },
+  {
+    "title": "Thunderstorm safety",
+    "text": "During thunderstorms, move indoors to a substantial building or an enclosed hard-topped vehicle. Avoid open fields, isolated trees, water, and metal structures. Follow local weather warnings and emergency guidance. WeatherGPT is not an official emergency alert service."
+  },
+  {
+    "title": "Heat and hydration",
+    "text": "In hot weather, drink water regularly, seek shade, wear lightweight breathable clothing, and reduce strenuous outdoor activity during the hottest part of the day. Heat risk depends on humidity, sun exposure, activity, and personal circumstances as well as air temperature."
+  },
+  {
+    "title": "Wind safety",
+    "text": "Strong winds can make cycling and outdoor activities more difficult and may move loose objects. Secure lightweight items and take care near trees and temporary structures. Follow official warnings when wind conditions are hazardous."
+  },
+  {
+    "title": "Understanding forecasts",
+    "text": "Weather forecasts are estimates based on atmospheric observations and models. Forecast confidence generally decreases farther into the future. Temperature highs and lows refer to the forecast day; precipitation probability is a chance, not an expected rainfall amount."
+  },
+  {
+    "title": "Cold weather guidance",
+    "text": "In cool conditions, layers can help maintain comfort. Wind and dampness can make conditions feel colder than the measured air temperature. Check local conditions and dress appropriately for the activity and duration outdoors."
+  },
+  {
+    "title": "Weather and travel planning",
+    "text": "Before travelling, review the latest forecast for both departure and destination, especially precipitation, thunderstorms, wind, and extreme temperatures. WeatherGPT provides general information and should not replace official meteorological or emergency advisories."
+  }
+]
